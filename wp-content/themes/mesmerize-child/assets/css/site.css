@@ -2178,6 +2178,12 @@ body.nav-open .nav-toggle__close {
 	padding-top: 2px;
 }
 
+.timeline__event + .timeline__event {
+	margin-top: 18px;
+	padding-top: 18px;
+	border-top: 1px solid var(--border);
+}
+
 .timeline__body h3 {
 	margin: 0 0 4px;
 	font-size: 18px;
